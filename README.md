@@ -1,31 +1,20 @@
-# 👋 Hey, I’m Ebuka
+# Hi, I'm Chiebuka
 
-**Product-minded software engineer** who likes shipping real things and fixing what actually blocks users.
+I build mobile apps, backend services, and data pipelines. I'm studying Computer Science at Case Western Reserve University and graduating in May 2027.
 
----
-## 🚀 Currently building
+I'm a co-founder of [Helthy](https://helthy.app), a fitness and nutrition app with **5,000+ registered users**. I built its mobile app and backend with my co-founder, and continue working on the product as people use it.
 
-- 🏋🏽 **Helthy** — fitness platform with **800+ users** (workouts + nutrition in one flow)
+My experience includes software engineering internships at Honeywell, John Deere, and Parker Hannifin, and founding engineering work at Buckeye AI.
 
-- 💇🏽 **Krown** — booking + operations for beauty professionals in Nigeria
+## Selected work
 
-- ⚙️ **Refactr** — high-volume file conversion web app
+- **[Helthy engineering showcase](https://github.com/ebuka2385/helthy-showcase)**: my work on meal logging, workout tracking, and personalized coaching. React Native, TypeScript, Fastify, PostgreSQL, and Prisma. [Explore the product](https://helthy.app). Production source remains private.
+- **[Reclaim](https://github.com/ebuka2385/Reclaim-v1)**: a campus lost-and-found project with a mobile app and backend. Public source and development history are available.
+- **[Refactr](https://github.com/TosaOdiase/Refactr)**: a collaborative file-conversion project built with TypeScript, React, and Next.js.
+- **[Coding practice](https://github.com/ebuka2385/neetcode-submissions)**: my NeetCode problem submissions.
 
----
-## 🧠 I care about
+## Tools
 
-- activation & retention > feature count  
-- simple systems over clever ones  
-- talking to users *before* building
+TypeScript, JavaScript, Python, SQL, React, React Native, Node.js, PostgreSQL, Prisma, and Docker.
 
----
-## 🛠 Tech I use a lot
-
-**TypeScript · Python · SQL**  
-React · Node.js · PostgreSQL · Docker
-
----
-## 📫 Reach me
-
-- LinkedIn → https://linkedin.com/in/chiebuka-onyejesi  
-- Email → chiebukaonyejesi@gmail.com
+[LinkedIn](https://www.linkedin.com/in/chiebuka-onyejesi/) · [Email](mailto:chiebukaonyejesi@gmail.com)
